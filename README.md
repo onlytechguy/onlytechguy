@@ -12,20 +12,13 @@
 
 </div>
 
-<table>
-<tr>
-<td width="58%">
-
 I build practical digital products for businesses and people: responsive websites, web apps, mobile apps, e-commerce stores, and custom software. I focus on clean interfaces, reliable integrations, and thoughtful delivery from the first screen through testing and refinement.
 
-</td>
-<td width="42%" align="center">
+<div align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="340" alt="Animated illustration of a developer coding at a computer" />
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="Animated illustration of a developer coding at a computer" />
 
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
