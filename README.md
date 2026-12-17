@@ -23,14 +23,6 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=24&duration=3000&pause=800&color=F7B801&vCenter=true&width=600&height=40&lines=Full+Stack+Developer;Mobile+App+Developer;SaaS+Builder;Shopify+Developer" alt="Full Stack Developer, Mobile App Developer, SaaS Builder, Shopify Developer" />
 
-## 📈 My Experience
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Experience-5_years-2F80ED?style=for-the-badge" alt="5 years of experience" />
-  <img src="https://img.shields.io/badge/Websites-98+-2F80ED?style=for-the-badge" alt="98+ websites" />
-  <img src="https://img.shields.io/badge/Mobile_apps-34+-2F80ED?style=for-the-badge" alt="34+ mobile apps" />
-</p>
-
 ## 🛠️ Tech & Tools
 
 <p>
@@ -55,8 +47,14 @@
 | 🤖 **Nevas Brand** | A platform that gives shops AI employees to answer their customers. Built with Next.js, TypeScript and Supabase. | [Visit website](https://www.nevasbrand.com) |
 | 🛍️ **Fetch YorDeal** | A Shopify online store for clothing, footwear, jewelry and watches. | [Visit store](https://fetchyordeal.com) |
 
-## 📊 Languages I Use
+## 📊 GitHub Stats
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=onlytechguy&show_icons=true&hide_border=true" alt="GitHub stats" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=onlytechguy&hide_border=true&ring=2F80ED&fire=2F80ED&currStreakLabel=2F80ED" alt="GitHub streak" />
+</p>
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=onlytechguy&layout=compact&hide_border=true" alt="Most used languages" />
 </p>
