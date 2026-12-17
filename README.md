@@ -1,10 +1,16 @@
 # Ayomide Adagunodo
 
-### Software Developer · Founder of ONLY TECH GUY
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Software+Developer;Founder+of+ONLY+TECH+GUY;Web+%7C+Mobile+%7C+E-commerce" alt="Animated introduction: Software Developer and Founder of ONLY TECH GUY" />
+
+**Software Developer · Founder of ONLY TECH GUY**
 
 I build practical digital products for businesses and people: responsive websites, web apps, mobile apps, e-commerce stores, and custom software. I focus on clear interfaces, reliable integrations, and thoughtful delivery from the first screen through testing and refinement.
 
-**Portfolio:** [onlytechguy.dev](https://onlytechguy.dev) · **LinkedIn:** [Ayomide Adagunodo](https://www.linkedin.com/in/ayomide-adagunodo-013b5b456/)
+[Portfolio](https://onlytechguy.dev) · [LinkedIn](https://www.linkedin.com/in/ayomide-adagunodo-013b5b456/) · [Email](mailto:hello@onlytechguy.dev)
+
+</div>
 
 ## What I build
 
@@ -19,6 +25,19 @@ I build practical digital products for businesses and people: responsive website
 **Mobile:** React Native, Expo  
 **Backend & data:** Node.js, REST APIs, PostgreSQL, Supabase  
 **Commerce & tools:** Shopify, Liquid, WordPress, Git, GitHub
+
+## GitHub stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=onlytechguy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub account stats for onlytechguy" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=onlytechguy&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages on public repositories" />
+
+<img src="https://streak-stats.demolab.com?user=onlytechguy&theme=tokyonight&hide_border=true" alt="GitHub contribution streak for onlytechguy" />
+
+</div>
+
+GitHub calculates official contribution activity and achievements from account activity. These visual stats cards are third-party widgets based on publicly visible GitHub data; availability and counts can differ from GitHub's own profile.
 
 ## Selected projects
 
