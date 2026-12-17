@@ -22,9 +22,11 @@ I build practical digital products for businesses and people: responsive website
 
 ## Selected projects
 
-- **GOVIRA** — Real estate app I built. See project details on [my portfolio](https://onlytechguy.dev).
-- **KORVI** — E-commerce mobile app in development, focused on product discovery and shopping.
-- **DODGE** — Automotive marketplace concept in development, focused on vehicle listings and search.
+- **GOVIRA** — Property discovery interface demo with searchable sample homes and saved listings. [Live demo](https://onlytechguy.github.io/govira-property-discovery/) · [Source](https://github.com/onlytechguy/govira-property-discovery)
+- **KORVI** — Storefront demo for an e-commerce mobile project in development, with sample products and a local shopping bag. [Live demo](https://onlytechguy.github.io/korvi-commerce-demo/) · [Source](https://github.com/onlytechguy/korvi-commerce-demo)
+- **DODGE** — Automotive marketplace concept in development, with sample vehicle listings and filters. [Live demo](https://onlytechguy.github.io/dodge-auto-marketplace-demo/) · [Source](https://github.com/onlytechguy/dodge-auto-marketplace-demo)
+
+Each demo uses fictional sample data. Checkout, seller contact, payments, and real property services are not connected.
 
 ## Work with me
 
